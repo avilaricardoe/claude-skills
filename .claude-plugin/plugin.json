@@ -1,0 +1,12 @@
+{
+  "name": "ai-delivery-skills",
+  "description": "Release gates, model-swap runbooks, agent state, and readable agent reports: AI delivery skills from production practice.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ricardo Avila",
+    "url": "https://512ai.co"
+  },
+  "homepage": "https://github.com/avilaricardoe/claude-skills",
+  "license": "MIT",
+  "keywords": ["ai-delivery", "release-management", "evals", "agents", "tpm"]
+}

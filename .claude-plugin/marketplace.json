@@ -1,0 +1,15 @@
+{
+  "name": "avilaricardoe",
+  "description": "AI delivery skills from production practice, by Ricardo Avila.",
+  "owner": {
+    "name": "Ricardo Avila",
+    "url": "https://512ai.co"
+  },
+  "plugins": [
+    {
+      "name": "ai-delivery-skills",
+      "source": "./",
+      "description": "Release gates, model-swap runbooks, agent state, and readable agent reports: AI delivery skills from production practice."
+    }
+  ]
+}
